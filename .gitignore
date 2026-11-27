@@ -12,6 +12,8 @@ pi-web-access/
 ssh-*
 web-search-cache/
 snapshots/
+.vscode
+crashes.json
 
 # >>> pi-crew managed extension symlinks >>>
 agent/extensions/permission-gate.ts
