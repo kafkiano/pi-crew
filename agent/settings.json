@@ -2,10 +2,11 @@
   "npmCommand": [
     "pnpm"
   ],
-  "lastChangelogVersion": "0.87.1",
+  "lastChangelogVersion": "1.6.0",
   "packages": [
     "npm:pi-web-access",
-    "npm:pi-ollama-cloud"
+    "npm:pi-ollama-cloud",
+    "npm:pi-ssh-remote"
   ],
   "defaultProvider": "ollama-cloud",
   "defaultModel": "glm-5.2",
@@ -16,5 +17,12 @@
   "theme": "dark",
   "compaction": {
     "enabled": true
+  },
+  "defaultProjectTrust": "ask",
+  "enableInstallTelemetry": false,
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-ollama-cloud\",\"scope\":\"user\"}": "0.13.1",
+    "{\"source\":\"npm:pi-ssh-remote\",\"scope\":\"user\"}": "0.1.16"
   }
 }
