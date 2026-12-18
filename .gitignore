@@ -6,6 +6,7 @@ mcp-cache.json
 npm
 exa-usage.json
 cache
+crashes.json
 .scratch
 models-store.json
 pi-web-access/
